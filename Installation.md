@@ -1,0 +1,1 @@
+You can download the package from the releases page.

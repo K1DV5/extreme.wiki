@@ -13,6 +13,6 @@ For Kiwi
 
 - Download the crx file from the (release page
 [http://GitHub.com/K1DV5/extreme/releases/latest]
-- Go to kiwi://extensions in Kiwi
+- Go to `kiwi://extensions` in Kiwi
 - Enable developer mode
 - Tap Load, and select the downloaded crx file
